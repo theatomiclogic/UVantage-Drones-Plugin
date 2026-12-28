@@ -2,7 +2,7 @@
 
 # UVantage Drones: drone deliveries for your shop
 
-A shop plugin and mod for Unturned 3.26 servers. Order goods at a terminal, a drone flies them to your landing pad, and you sell them from racks and shelves.
+A shop plugin and mod for Unturned 3.26 servers. Order goods on a laptop, a drone flies them to your landing pad, and you sell them from racks and shelves.
 
 **[Download UVantage-Drones-Plugin.zip](../../releases/latest/download/UVantage-Drones-Plugin.zip)**
 
@@ -36,9 +36,9 @@ In the configuration file, then `/rocket reload UVantageDrones`:
 Every other text is in `UVantageDrones.en.translation.xml`.
 
 ## First shop
-Item IDs for `/give`: terminal 32456, landing pad 32450, stock shelf 32464, clothing rack 32460, hat stand 32461, gun rack 32462, display shelf 32463, sewing machine 32465, gun workbench 32466, mop 32467, car marker 32468, open sign 32469, disks 32475 (Clothing), 32476 (Guns), 32477 (Cars). Racks, benches, mop, sign and disks are also sold under Supplies.
+Item IDs for `/give`: laptop 32456, landing pad 32450, stock shelf 32464, clothing rack 32460, hat stand 32461, gun rack 32462, display shelf 32463, sewing machine 32465, gun workbench 32466, mop 32467, car marker 32468, open sign 32469, disks 32475 (Clothing), 32476 (Guns), 32477 (Cars). Racks, benches, mop, sign and disks are also sold under Supplies.
 
-1. Put the pad under open sky and press F on the terminal.
+1. Put the pad under open sky and the laptop on a table or counter. Press F on the laptop: the camera moves to its screen and the shop opens. Click beside the window or walk away to close it.
 2. Pick items, review, place the order. The drone lands the box on the pad.
 3. F takes the box in both hands. F on a stock shelf or rack unloads it in 3 seconds; left click puts it down. Crouch and press F to open a box where it stands.
 4. Put items in a rack: they hang on it. F on one sets its price. Customers press F to buy, and you are paid even when you are offline.
@@ -66,7 +66,7 @@ Picture names for `Icon`: beans soup mre chips bacon granola water milk orange m
 | Command | Permission |
 |---|---|
 | `/drone status`, `/drone cancel`, `/drone help` | `drone` |
-| `/drone` (order without a terminal) | `drone` + `drone.remote` |
+| `/drone` (order without a laptop) | `drone` + `drone.remote` |
 | `/drone test` (free test box), `/drone depot` (drones start from where you stand), `/drone dirt` | `drone` + `drone.admin` |
 
 ## For other plugins
@@ -74,7 +74,7 @@ Picture names for `Icon`: beans soup mre chips bacon granola water milk orange m
 
 ## Good to know
 - IDs 32450 to 32481 are used.
-- Do not run the mod without the plugin: the terminal and racks are then ordinary storages.
+- Do not run the mod without the plugin: the laptop and racks are then ordinary storages.
 - Catalogue pictures are renders of the game's own items. The shop props are original models. Font: Inter (licence included). Sounds and licences: see [CREDITS.md](CREDITS.md).
 
 ## Other UVantage downloads
